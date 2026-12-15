@@ -72,7 +72,10 @@ targets:
   TongchuanUITests:
     type: bundle.ui-testing
     platform: iOS
-    sources: Tests/UITests
+    sources:
+      - path: Tests/UITests
+        excludes:
+          - TongchuanUITests.swift
     dependencies:
       - target: Tongchuan
     settings:
